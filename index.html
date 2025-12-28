@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lawal Abubakar Babatunde | Senior Blockchain Engineer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header .title {
+            font-size: 1.3em;
+            opacity: 0.95;
+            margin-bottom: 20px;
+        }
+
+        .header .tagline {
+            font-size: 1.1em;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .content {
+            padding: 50px 40px;
+        }
+
+        .featured {
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 40px;
+            border-left: 6px solid #3b82f6;
+        }
+
+        .featured h2 {
+            color: #1e3a8a;
+            font-size: 2em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .featured h2::before {
+            content: "🚀";
+            font-size: 1.2em;
+        }
+
+        .featured .description {
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: #1e40af;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .tech-badge {
+            background: #3b82f6;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 600;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+
+        .feature-item {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            border: 2px solid #e0f2fe;
+        }
+
+        .feature-item h4 {
+            color: #1e3a8a;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1em;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary {
+            background: #3b82f6;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #2563eb;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(59, 130, 246, 0.4);
+        }
+
+        .btn-secondary {
+            background: #1e3a8a;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: #1e40af;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(30, 58, 138, 0.4);
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h3 {
+            color: #1e3a8a;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #3b82f6;
+            padding-bottom: 10px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skill-category {
+            background: #f8fafc;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #3b82f6;
+        }
+
+        .skill-category h4 {
+            color: #1e3a8a;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .skill-category ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .skill-category li {
+            padding: 5px 0;
+            color: #475569;
+        }
+
+        .skill-category li::before {
+            content: "▹ ";
+            color: #3b82f6;
+            font-weight: bold;
+        }
+
+        .contact {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .contact h3 {
+            color: white;
+            border: none;
+            margin-bottom: 20px;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .contact-link {
+            color: white;
+            text-decoration: none;
+            font-size: 1.1em;
+            padding: 10px 20px;
+            border: 2px solid white;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-link:hover {
+            background: white;
+            color: #1e3a8a;
+            transform: translateY(-2px);
+        }
+
+        .screenshot-placeholder {
+            background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%);
+            border-radius: 10px;
+            padding: 60px 20px;
+            text-align: center;
+            margin: 20px 0;
+            border: 2px dashed #3b82f6;
+        }
+
+        .screenshot-placeholder p {
+            color: #1e3a8a;
+            font-size: 1.1em;
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .header .title {
+                font-size: 1.1em;
+            }
+
+            .content {
+                padding: 30px 20px;
+            }
+
+            .featured {
+                padding: 25px;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Lawal Abubakar Babatunde</h1>
+            <div class="title">Senior Blockchain Engineer | Co-Founder @ Fundable Finance</div>
+            <div class="tagline">Building production DeFi protocols on StarkNet | Cairo • Solidity • Full-Stack Web3</div>
+        </div>
+
+        <div class="content">
+            <!-- Featured Project -->
+            <div class="featured">
+                <h2>Fundable Finance</h2>
+                <div class="description">
+                    Co-founded and architected a production-ready DeFi protocol on StarkNet enabling payment streaming and token distribution. Built complete full-stack solution from smart contracts to frontend interface.
+                </div>
+
+                <div class="tech-stack">
+                    <span class="tech-badge">Cairo</span>
+                    <span class="tech-badge">StarkNet</span>
+                    <span class="tech-badge">TypeScript</span>
+                    <span class="tech-badge">React</span>
+                    <span class="tech-badge">Next.js</span>
+                    <span class="tech-badge">Node.js</span>
+                    <span class="tech-badge">PostgreSQL</span>
+                </div>
+
+                <div class="features">
+                    <div class="feature-item">
+                        <h4>💸 Payment Streaming</h4>
+                        <p>Linear vesting with pause, restart, and cancel functionality</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>🎯 Token Distribution</h4>
+                        <p>Bulk distribution with equal or weighted allocation</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>🔒 NFT Transferability</h4>
+                        <p>Stream ownership represented as transferable NFTs</p>
+                    </div>
+                    <div class="feature-item">
+                        <h4>⚙️ Protocol Fees</h4>
+                        <p>Configurable fee system with event tracking</p>
+                    </div>
+                </div>
+
+                <div class="screenshot-placeholder">
+                    <p>📸 Add your Fundable Finance screenshots or demo video here</p>
+                    <p style="font-size: 0.9em; margin-top: 10px; opacity: 0.8;">Replace this section with actual product images</p>
+                </div>
+
+                <div class="cta-buttons">
+                    <a href="https://github.com/Fundable-Protocol/fundable" class="btn btn-primary" target="_blank">
+                        📦 View Smart Contracts
+                    </a>
+                    <a href="https://github.com/Fundable-Protocol/fundable-fe" class="btn btn-secondary" target="_blank">
+                        💻 View Frontend
+                    </a>
+                    <a href="https://github.com/Fundable-Protocol/Backend" class="btn btn-secondary" target="_blank">
+                        🔧 View Backend
+                    </a>
+                </div>
+            </div>
+
+            <!-- Skills Section -->
+            <div class="section">
+                <h3>Technical Expertise</h3>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Smart Contracts</h4>
+                        <ul>
+                            <li>Cairo (StarkNet)</li>
+                            <li>Solidity (Ethereum)</li>
+                            <li>Rust (Solana)</li>
+                            <li>DeFi Protocols</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Frontend</h4>
+                        <ul>
+                            <li>React & Next.js</li>
+                            <li>TypeScript</li>
+                            <li>Web3 Integration</li>
+                            <li>Wallet Connectors</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Backend</h4>
+                        <ul>
+                            <li>Node.js & Express</li>
+                            <li>PostgreSQL</li>
+                            <li>TypeORM</li>
+                            <li>GraphQL</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Blockchain</h4>
+                        <ul>
+                            <li>StarkNet Ecosystem</li>
+                            <li>Ethereum & L2s</li>
+                            <li>Token Economics</li>
+                            <li>Protocol Design</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Work -->
+            <div class="section">
+                <h3>Additional Experience</h3>
+                <div class="feature-item" style="margin-bottom: 15px;">
+                    <h4>🎓 Consensys Blockchain Bootcamp Graduate</h4>
+                    <p>Comprehensive training in blockchain development, smart contracts, and Web3 technologies</p>
+                </div>
+                <div class="feature-item">
+                    <h4>🌟 Open Source Contributor</h4>
+                    <p>Active contributions to blockchain projects and Web3 ecosystem tools</p>
+                </div>
+            </div>
+
+            <!-- Contact -->
+            <div class="contact">
+                <h3>Let's Build Together</h3>
+                <p style="font-size: 1.1em; margin-bottom: 10px;">Open to senior blockchain engineering roles and consulting opportunities</p>
+                <p style="opacity: 0.9;">Based in Nigeria 🇳🇬 | Available for remote work globally</p>
+                
+                <div class="contact-links">
+                    <a href="mailto:utility4all@gmail.com" class="contact-link">📧 Email</a>
+                    <a href="https://github.com/utilitycoder" class="contact-link" target="_blank">💻 GitHub</a>
+                    <a href="https://linkedin.com/in/lawalbabatunde" class="contact-link" target="_blank">💼 LinkedIn</a>
+                    <a href="https://twitter.com/utility6151" class="contact-link" target="_blank">🐦 Twitter</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
